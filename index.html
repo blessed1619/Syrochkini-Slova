@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="newyear">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; child-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F2F8E6">
+<meta name="description" content="Сырочкины слова — добрый тренажёр словарных слов и ударений для 4 класса. Работает без интернета.">
+<meta name="color-scheme" content="light">
+<meta name="application-name" content="Сырочкины слова">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Сырочкины слова">
+<meta name="format-detection" content="telephone=no">
+<title>Сырочкины слова — словарные слова и ударения для 4 класса</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/ny2027-favicon.svg?v=c8e19316d209" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/ny2027-apple-touch-icon-180.png?v=c8e19316d209">
+<script src="js/theme.js"></script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/" aria-label="Сырочкины слова — на главную">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <ellipse cx="16" cy="19" rx="11" ry="9.5" fill="#8EDD6A"/>
+          <circle cx="10.5" cy="10.5" r="5.2" fill="#fff" stroke="#3E9E43" stroke-width="1.6"/>
+          <circle cx="21.5" cy="10.5" r="5.2" fill="#fff" stroke="#3E9E43" stroke-width="1.6"/>
+          <circle cx="11.3" cy="11.1" r="1.9" fill="#1B3D2F"/>
+          <circle cx="20.7" cy="11.1" r="1.9" fill="#1B3D2F"/>
+          <path d="M11 19.5 Q16 24 21 19.5" stroke="#245C3A" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="8" cy="19" r="1.7" fill="#FFB3A7" opacity=".85"/><circle cx="24" cy="19" r="1.7" fill="#FFB3A7" opacity=".85"/>
+        </svg>
+      </span>
+      <span class="brand-text">Сырочкины слова</span>
+    </a>
+    <nav class="topnav" id="topnav" aria-label="Разделы">
+      <a href="#/" data-nav="home">Главная</a>
+      <a href="#/words" data-nav="words">Словарик</a>
+      <a href="#/accents" data-nav="accents">Ударения</a>
+      <a href="#/mistakes" data-nav="mistakes">Повторить</a>
+      <a href="#/stats" data-nav="stats">Успехи</a>
+      <a href="#/settings" data-nav="settings">Настройки</a>
+    </nav>
+    <div class="topbar-actions"></div>
+  </header>
+
+  <main class="main" id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Навигация">
+    <a href="#/" data-nav="home"><span class="tab-ico"></span><span>Главная</span></a>
+    <a href="#/words" data-nav="words"><span class="tab-ico"></span><span>Словарик</span></a>
+    <a href="#/accents" data-nav="accents"><span class="tab-ico"></span><span>Ударения</span></a>
+    <a href="#/mistakes" data-nav="mistakes"><span class="tab-ico"></span><span>Повторить</span></a>
+    <a href="#/stats" data-nav="stats"><span class="tab-ico"></span><span>Успехи</span></a>
+    <a href="#/settings" data-nav="settings"><span class="tab-ico"></span><span>Настройки</span></a>
+  </nav>
+</div>
+
+<div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+<div id="modal-root"></div>
+
+<script src="js/words.js"></script>
+<script src="js/accents-words.js"></script>
+<script src="js/ortho.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/accents.js"></script>
+<script src="js/accents-ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/snow.js"></script>
+</body>
+</html>
